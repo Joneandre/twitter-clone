@@ -3,72 +3,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home / X</title>
+    <link rel="shortcut icon" href="./assets/download.png" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
 </head>
-
 <body>
-   
-    <div class="sidebar">
 
-        <div class="logo">
-            <img src="./assets/download.png" alt="">
-        </div>
-        
-        <div class="sidebar-left">
-
-            
-            <span class="material-symbols-outlined">
-                home
-                </span>
-                <span class="material-symbols-outlined">
-                    search
-                    </span>
-                    <span class="material-symbols-outlined">
-                        notifications
-                        </span>
-                        <span class="material-symbols-outlined">
-                            mail
-                            </span>
-                            <span class="material-symbols-outlined">
-                                indeterminate_check_box
-                                </span>
-                                <span class="material-symbols-outlined">
-                                    person
-                                    </span>
-                                    <span class="material-symbols-outlined">
-                                        more
-                                        </span>
-                                        <span class="material-symbols-outlined" style="color: aqua;">
-                                            temp_preferences_eco
-                                            </span>
-                                            <i><img src="./assets/20230812_175236.jpg" alt=""></i>
-
-         </div>
-    </div>
-
-    <div class="main">
-        <div class="option">
-            <span>For you</span>
-            <span>Following</span>
-        </div>
-        <div class="option-below">
-            <form>
-                <i><img src="./assets/20230812_175236.jpg" alt=""></i>
-                <input type="text" placeholder="What's Happening?!">
-            </form>
-            <div class="icons">
-                <div class="icon">
-                <i>a</i>
-                <i>b</i>
-                <i>c</i>
-                <i>d</i>
-                <i>e</i>
+    <div class="container">
+        <!-- Sidebar (Left) -->
+        <header class="sidebar">
+            <a href="#" class="sidebar__logo">
+                <img src="./assets/download.png" alt="X Logo">
+            </a>
+            <nav class="sidebar__nav">
+                <a href="#" class="sidebar__link sidebar__link--active">
+                    <span class="material-symbols-outlined">home</span>
+                    <span class="sidebar__link-text">Home</span>
+                </a>
+                <a href="#" class="sidebar__link">
+                    <span class="material-symbols-outlined">search</span>
+                    <span class="sidebar__link-text">Explore</span>
+                </a>
+                <a href="#" class="sidebar__link">
+                    <span class="material-symbols-outlined">notifications</span>
+                    <span class="sidebar__link-text">Notifications</span>
+                </a>
+                <a href="#" class="sidebar__link">
+                    <span class="material-symbols-outlined">mail</span>
+                    <span class="sidebar__link-text">Messages</span>
+                </a>
+                <a href="#" class="sidebar__link">
+                    <span class="material-symbols-outlined">person</span>
+                    <span class="sidebar__link-text">Profile</span>
+                </a>
+                <a href="#" class="sidebar__link">
+                    <span class="material-symbols-outlined">more_horiz</span>
+                    <span class="sidebar__link-text">More</span>
+                </a>
+            </nav>
+            <button class="sidebar__tweet">Post</button>
+            <div class="sidebar__profile">
+                <img class="sidebar__profile-avatar" src="./assets/20230812_175236.jpg" alt="Your avatar">
+                <div class="sidebar__profile-info">
+                    <span class="sidebar__profile-name">Your Name</span>
+                    <span class="sidebar__profile-handle">@yourhandle</span>
+                </div>
+                <span class="material-symbols-outlined">more_horiz</span>
             </div>
-                <button>post</button>
+        </header>
+
+        <!-- Main Feed -->
+        <main class="feed">
+            <div class="feed__header">
+                <h2>Home</h2>
+                <div class="feed__tabs">
+                    <a class="feed__tab feed__tab--active">For you</a>
+                    <a class="feed__tab">Following</a>
+                </div>
             </div>
-        </div>
+
+            <div class="feed__tweet-box">
+                <img class="feed__tweet-box-avatar" src="./assets/20230812_175236.jpg" alt="Your avatar">
+                <form class="feed__tweet-box-form">
+                    <input type="text" placeholder="What's happening?!">
+                    <div class="feed__tweet-box-actions">
+                        <div class="feed__tweet-box-icons">
+                            <span class="material-symbols-outlined">image</span>
+                            <span class="material-symbols-outlined">gif_box</span>
+                            <span class="material-symbols-outlined">ballot</span>
+                            <span class="material-symbols-outlined">sentiment_satisfied</span>
+                            <span class="material-symbols-outlined">calendar_today</span>
+                        </div>
+                        <button type="submit" class="feed__tweet-box-button">Post</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="feed__timeline">
+                <!-- Tweet 1 -->
+                <article class="tweet">
+                    <img class="tweet__avatar" src="./assets/nkele.jpg" alt="Nkele Diphuko's avatar">
+                    <div class="tweet__content">
+                        <div class="tweet__header">
+                            <span class="tweet__author-name">Nkele Diphuko</span>
+                            <span class="tweet__author-handle">@officialdk</span>
+                            <span class="tweet__timestamp">· 1h</span>
+                        </div>
+                        <p class="tweet__body">Your time is limited, so don't waste it living someone else's life. Don't be trapped by dogma – which is living with the results of other people's thinking.</p>
+                        <div class="tweet__actions">
+                            <a><span class="material-symbols-outlined">chat_bubble</span> 120</a>
+                            <a><span class="material-symbols-outlined">repeat</span> 1.3k</a>
+                            <a><span class="material-symbols-outlined">favorite</span> 10</a>
+                            <a><span class="material-symbols-outlined">bar_chart</span> 1.8k</a>
+                            <a><span class="material-symbols-outlined">ios_share</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 2 -->
+                <article class="tweet">
+                    <img class="tweet__avatar" src="https://pbs.twimg.com/profile_images/1741753635158024192/j0m8Ucvv_400x400.jpg" alt="Fabrizio's avatar">
+                    <div class="tweet__content">
+                        <div class="tweet__header">
+                            <span class="tweet__author-name">Fabrizio</span>
+                            <span class="tweet__author-handle">@faborg</span>
+                            <span class="tweet__timestamp">· 2h</span>
+                        </div>
+                        <p class="tweet__body">Rashyyy</p>
+                        <img class="tweet__image" src="https://pbs.twimg.com/media/Ggzw6hJWQAANnaq?format=jpg&name=medium" alt="Tweet image">
+                        <div class="tweet__actions">
+                            <a><span class="material-symbols-outlined">chat_bubble</span> 120</a>
+                            <a><span class="material-symbols-outlined">repeat</span> 1.3k</a>
+                            <a><span class="material-symbols-outlined">favorite</span> 10</a>
+                            <a><span class="material-symbols-outlined">bar_chart</span> 1.8k</a>
+                            <a><span class="material-symbols-outlined">ios_share</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 3 -->
+                <article class="tweet">
+                    <img class="tweet__avatar" src="https://pbs.twimg.com/profile_images/1874558173962481664/8HSTqIlD_400x400.jpg" alt="Elon Musk's avatar">
+                    <div class="tweet__content">
+                        <div class="tweet__header">
+                            <span class="tweet__author-name">Elon Musk</span>
+                            <span class="tweet__author-handle">@elon</span>
+                            <span class="tweet__timestamp">· 5h</span>
+                        </div>
+                        <p class="tweet__body">If life gives lemons, make a lemonade. I'm who what God says I am, i dont live up to sociate standards, i set my own.</p>
+                        <div class="tweet__actions">
+                            <a><span class="material-symbols-outlined">chat_bubble</span> 20</a>
+                            <a><span class="material-symbols-outlined">repeat</span> 2k</a>
+                            <a><span class="material-symbols-outlined">favorite</span> 100</a>
+                            <a><span class="material-symbols-outlined">bar_chart</span> 2.8k</a>
+                            <a><span class="material-symbols-outlined">ios_share</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tweet 4 -->
+                <article class="tweet">
+                    <img class="tweet__avatar" src="https://pbs.twimg.com/profile_images/1348233133808881671/_MBEev4O_400x400.jpg" alt="Kaizer Chiefs' avatar">
+                    <div class="tweet__content">
+                        <div class="tweet__header">
+                            <span class="tweet__author-name">Kaizerchiefsofficial</span>
+                            <span class="tweet__author-handle">@officialchiefs</span>
+                            <span class="tweet__timestamp">· 10h</span>
+                        </div>
+                        <p class="tweet__body">90 + 5’| #KC 2 : 1 #ST Full time score: (Duba 28’ 57’) Kaizer Chiefs 2 : 1 Stellenbosch FC (Lekoloane 20’) Betway Man of the Match: Wandile Duba</p>
+                        <img class="tweet__image" src="https://pbs.twimg.com/media/Ggy1c6qXYAAK6hx?format=jpg&name=medium" alt="Tweet image">
+                        <div class="tweet__actions">
+                            <a><span class="material-symbols-outlined">chat_bubble</span> 1120</a>
+                            <a><span class="material-symbols-outlined">repeat</span> 5.3k</a>
+                            <a><span class="material-symbols-outlined">favorite</span> 1021</a>
+                            <a><span class="material-symbols-outlined">bar_chart</span> 4.8k</a>
+                            <a><span class="material-symbols-outlined">ios_share</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <!-- Widgets (Right Sidebar) -->
+        <aside class="widgets">
+            <div class="widgets__search">
+                <span class="material-symbols-outlined widgets__search-icon">search</span>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <div class="widgets__container">
+                <h2 class="widgets__title">What's happening</h2>
+                <div class="widgets__trend">
+                    <div class="widgets__trend-info">
+                        <span>Sports · Trending</span>
+                        <h3>Amad</h3>
+                        <span>347.8k posts</span>
+                    </div>
+                    <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+                <div class="widgets__trend">
+                    <div class="widgets__trend-info">
+                        <span>Sports · Trending</span>
+                        <h3>Kelly Khumalo</h3>
+                        <span>347.8k posts</span>
+                    </div>
+                    <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+                <div class="widgets__trend">
+                    <div class="widgets__trend-info">
+                        <span>Politics · Trending</span>
+                        <h3>Fees must fall</h3>
+                        <span>347.8k posts</span>
+                    </div>
+                    <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+                <a href="#" class="widgets__show-more">Show more</a>
+            </div>
+        </aside>
     </div>
 
 </body>
